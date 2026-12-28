@@ -66,6 +66,9 @@ You need Windows 10 or 11 (64-bit), Lenneth Recomp 0.1.1 with the game already i
    (`fr`, `es`, `it`, `de`) into the Lenneth Recomp folder, the one that contains `game-data`.
 3. Open `Langue.exe` and click a language. **English** puts the original files back.
 
+**Updating from 1.0:** close the game, replace your `lenneth-<code>.patch` files with the new ones, open `Langue.exe` and
+click your language again.
+
 ![The Langue.exe window with one button per language](images/tool.png)
 
 `Langue.exe` is not signed, so Windows may show a warning. Its source is in [`src`](src/Langue.cs), and `src/build.cmd`
@@ -92,6 +95,16 @@ texts at the end of the program and points the references to it. The rest of the
 New or doubtful texts stay in English, and if fewer than 60 % are found the program is left alone. This was checked on
 other builds of the port by reading the modified programs, not yet on a real later release.
 If an update changes the game data itself, new patches will be needed.
+
+## Changes
+
+**1.0.1**
+- Shorter names in the four languages for menu entries wider than the English ones: chapters, places, classes, skills,
+  traits, spells, monsters and items. The same names were updated in dialogues, descriptions and on the world map.
+- Two German item descriptions no longer run wider than the English text.
+- `Langue.exe` is the same as in 1.0. Widths were checked by calculation, not yet on every screen in the game.
+
+**1.0:** first release.
 
 ## Adding or correcting a language
 
@@ -136,6 +149,9 @@ joués en entier. Signalez les erreurs dans les « Issues », avec une capture.
    Décompressez-le et ouvrez son dossier [`download`](download). Copiez `Langue.exe` et les fichiers `lenneth-<code>.patch` voulus dans le dossier
    de Lenneth Recomp, celui qui contient `game-data`.
 3. Ouvrez `Langue.exe` et cliquez sur une langue. **English** remet les fichiers d'origine.
+
+**Depuis la 1.0 :** fermez le jeu, remplacez vos fichiers `lenneth-<code>.patch` par les nouveaux, ouvrez `Langue.exe` et
+recliquez sur votre langue. La 1.0.1 raccourcit les noms de menu trop longs dans les quatre langues.
 
 **Édition du jeu :** traductions faites et testées avec l'édition Crunchyroll 0.1.9. L'édition Square Enix n'a pas été
 testée ; si ses fichiers diffèrent, l'outil le dit et ne modifie rien.
