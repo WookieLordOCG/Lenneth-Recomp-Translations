@@ -1,0 +1,108 @@
+# Port menu texts: English|translation. ~ = new line, ¦ = a | inside the text
+Cheats & Unlocks|Trucchi e bonus
+Display & Voices|Immagine e voci
+Achievements|Imprese
+Achievements: |Imprese: 
+ of | su 
+Unlocked|Ottenuta
+Unlocked |Ottenuta il 
+Not yet unlocked|Non ancora ottenuta
+Exit Game|Esci
+Next Page|Avanti
+Select|Scegli
+Battle Cheats|Trucchi di battaglia
+Never Die|Immortalità
+Nobody in the party can fall in battle.|Nessuno nel gruppo può cadere in battaglia.
+Infinite DME, MP and EXP|EMD, PM ed ESP infiniti
+Unlimited stats for the party while in battle.|Risorse illimitate per il gruppo in battaglia.
+Instant Victory Button|Vittoria immediata
+Press F9 or right analog (R3) for immediate victory.|F9 o levetta destra (R3) per vincere all'istante.
+Instant Victory!|Vittoria immediata!
+Unlocks|Sblocchi
+All Einherjar|Tutti gli einherjar
+Every einherjar joins. Saves keep your party.|Tutti si uniscono a voi. Il salvataggio tiene il gruppo.
+All Abilities|Tutte le abilità
+Every skill at its top level. Saves keep yours.|Tutte al livello massimo. Il salvataggio tiene le vostre.
+All Items|Tutti gli oggetti
+99 of every item. Saves keep your inventory.|99 di ciascuno. Il salvataggio tiene l'inventario.
+All Movies|Tutti i filmati
+Unlock every movie in the Movie Gallery.|Sblocca tutti i filmati della galleria.
+All Voice Lines|Tutte le battute
+Unlock every line in the Voice Collection.|Sblocca tutte le battute della Raccolta delle voci.
+Extras|Extra
+Display|Immagine
+Fullscreen|Schermo intero
+Fill the screen (F11 also switches).|Riempie lo schermo (anche con F11).
+Display Resolution|Risoluzione
+Aspect Ratio|Formato immagine
+Achievement Notices|Avvisi delle imprese
+Show a message at the bottom when one is unlocked.|Mostra un messaggio in basso per ogni impresa.
+Character Scaling|Resa dei personaggi
+Texture Filtering|Filtro delle texture
+60 Frames per Second|60 immagini al secondo
+Smoother motion; the game keeps its speed.|Movimenti più fluidi, alla stessa velocità.
+Show Portraits|Ritratti
+Show the speaker's portrait in message windows.|Mostra il volto di chi parla.
+Voices|Voci
+Japanese Voices|Voci giapponesi
+Use the original Japanese voice track instead¦(not compatible with Generated Voices).|Usa le voci giapponesi originali¦(incompatibile con le voci generate).
+Custom Voices|Voci personali
+Use your own voice files (custom-voices folder).|Usa i vostri file audio (cartella custom-voices).
+Match display|Automatico
+The shape of your screen.|Il formato dello schermo.
+The original's shape.|Il formato originale.
+Widescreen.|Schermo largo.
+Ultrawide.|Ultrawide.
+Super ultrawide.|Super ultrawide.
+Ultrawide QHD.|QHD ultrawide.
+Same as Texture Filtering|Come le texture
+Characters follow Texture Filtering (default).|Segue il filtro delle texture (predefinito).
+Nearest|Pixel puri
+Hard pixel edges.|Contorni dei pixel netti.
+Bilinear|Bilineare
+Smooth characters.|Personaggi ammorbiditi.
+Character pixels smoothed along their edges.|Pixel dei personaggi levigati lungo i contorni.
+Character pixel corners filled in, colours kept.|Angoli dei personaggi riempiti, colori intatti.
+Character pixel edges rounded and blended.|Contorni dei personaggi arrotondati e sfumati.
+Sharp|Nitido
+Crisp, even pixels.|Pixel nitidi e regolari.
+Smooth textures and stretch (default).|Texture e adattamento morbidi (predefinito).
+PS1 pixels smoothed along their edges.|Pixel PS1 levigati lungo i contorni.
+PS1 pixel corners filled in, colours kept.|Angoli dei pixel PS1 riempiti, colori intatti.
+PS1 pixel edges rounded and blended.|Contorni dei pixel PS1 arrotondati e sfumati.
+Type Order|Per tipo
+Name Order|Per nome
+Newest First|Recenti
+Tap to run|Tocco per correre
+Double-tap a direction to run.|Due tocchi in una direzione per correre.
+Rumble Intensity|Vibrazione
+Now Loading...|Caricamento...
+Achievement unlocked: |Impresa ottenuta: 
+ unlocked (list in achievements.txt in the save folder)| ottenute (elenco in achievements.txt, cartella save)
+character |personaggio 
+Recruit |Reclutare 
+Start a new game|Iniziare una partita
+Unlock every other achievement|Ottenere tutte le altre imprese
+Watch the staff roll (ending)|Vedere i titoli di coda (finale)
+Watch the staff roll (other ending)|Vedere i titoli di coda (altro finale)
+Game over|Partita persa
+Lenneth reaches level 20|Lenneth raggiunge il livello 20
+Lenneth reaches level 40|Lenneth raggiunge il livello 40
+Lenneth reaches level 60|Lenneth raggiunge il livello 60
+Lenneth reaches level 80|Lenneth raggiunge il livello 80
+Lenneth reaches level 90|Lenneth raggiunge il livello 90
+Send an einherjar to Valhalla|Inviare un einherjar nel Valhalla
+Watch a movie|Vedere un filmato
+Complete the Voice Collection|Completare la Raccolta delle voci
+Open a treasure chest|Aprire uno scrigno
+Gain 10,000 Materialize Points|Ottenere 10.000 PM
+Gain 100,000 Materialize Points|Ottenere 100.000 PM
+Gain 1,000,000 Materialize Points|Ottenere 1.000.000 PM
+Defeat 100 enemies|Sconfiggere 100 nemici
+Defeat 500 enemies|Sconfiggere 500 nemici
+Defeat 1,000 enemies|Sconfiggere 1.000 nemici
+Auto (match the screen)|Auto (secondo lo schermo)
+Aspect ratio|Formato immagine
+Cancel|Annulla
+Current setting: |Impostazione attuale: 
+~~A new choice takes effect the next time you start the game.|~~La modifica avrà effetto al prossimo avvio del gioco.

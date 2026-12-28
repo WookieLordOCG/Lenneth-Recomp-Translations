@@ -1,0 +1,43 @@
+﻿LENNETH RECOMP : FRANÇAIS, ESPAÑOL, ITALIANO, DEUTSCH
+=====================================================
+Traductions complètes : dialogues, menus, objets, images, générique et menus ajoutés par le portage.
+
+Il faut
+- Windows 10 ou 11, 64 bits ;
+- Lenneth Recomp 0.1.1, avec le jeu Android 0.1.9 déjà importé par le lanceur ;
+- environ 450 Mo libres pour garder les fichiers d'origine.
+
+Installation
+1. Fermez le jeu et son lanceur.
+2. Copiez Langue.exe et les fichiers lenneth-<code>.patch voulus dans le dossier de Lenneth Recomp
+   (celui qui contient game-data) : fr = français, es = espagnol, it = italien, de = allemand.
+3. Ouvrez Langue.exe et cliquez sur la langue. Pour revenir à l'anglais : « English ».
+
+Bon à savoir
+- Une langue = un fichier lenneth-<code>.patch. Supprimer celui d'une langue non utilisée retire son bouton.
+- Les fichiers d'origine sont gardés dans langues\en : ne supprimez pas ce dossier.
+- Rien n'est modifié si un fichier du jeu n'est pas reconnu.
+- Après une mise à jour de Lenneth Recomp, seul son menu d'options repasse en anglais. Rouvrez Langue.exe et recliquez sur
+  votre langue : il s'adapte à la nouvelle version. Les textes nouveaux ou douteux restent en anglais.
+- Si une mise à jour change les données du jeu elles-mêmes, il faudra de nouveaux patchs ; rien n'est modifié d'ici là.
+- Testé avec l'édition Crunchyroll 0.1.9 du jeu ; l'édition Square Enix n'a pas été essayée.
+- Le lanceur est encore en anglais.
+- Les sauvegardes ne sont pas touchées.
+- Les patchs ne contiennent pas le jeu : seulement les textes traduits et les images de texte redessinées. Il faut posséder le jeu.
+- Traductions faites avec l'aide d'une IA. L'espagnol, l'italien et l'allemand n'ont pas encore été relus
+  par une personne dont c'est la langue.
+Traductions non officielles, sans lien avec Square Enix ni avec les auteurs de Lenneth Recomp.
+
+
+ENGLISH
+=======
+Full French, Spanish, Italian and German translations: dialogue, menus, items, images, credits and the port's menus.
+Needs Windows 10/11 (64-bit), Lenneth Recomp 0.1.1 and the Android game 0.1.9 already imported, about 450 MB free.
+Close the game and its launcher, copy Langue.exe and the lenneth-<code>.patch files you want (fr, es, it, de) into the
+Lenneth Recomp folder (the one with game-data), open Langue.exe and pick a language. "English" restores the original.
+Originals are kept in langues\en: do not delete it.
+After a Lenneth Recomp update, only the port's options menu goes back to English: open Langue.exe and click your language
+again, it adapts to the new version. New or doubtful strings stay in English.
+Tested with the Crunchyroll edition 0.1.9 of the game only; the Square Enix edition has not been tried.
+AI-assisted translations. Spanish, Italian and German have not been proofread by native speakers yet.
+The patches hold only translated text and redrawn text images, not the game: you must own it. Unofficial; not affiliated with Square Enix or the Lenneth Recomp authors.

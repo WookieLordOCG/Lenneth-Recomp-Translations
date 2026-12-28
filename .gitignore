@@ -1,0 +1,7 @@
+*.exe
+*.patch
+*.zip
+game-data/
+langues/
+!download/*.exe
+!download/*.patch
